@@ -1,5 +1,5 @@
 ## Install
-As a portable application no setup is necessary.
+As a portable application no setup is necessary.  
 Tick the 'start at startup' checkbox to enable automatic startup.
 
 ## Uninstall
